@@ -1,0 +1,1075 @@
+# command-line-arguments
+
+before walk main
+.   FOR tc(1) # main.go:10:5
+.   FOR-Post
+.   .   BLOCK # main.go:11:14
+.   FOR-Body
+.   .   DCL # main.go:11:9
+.   .   .   NAME-main.num1 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:11:9
+.   .   AS Def tc(1) # main.go:11:14
+.   .   .   NAME-main.num1 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:11:9
+.   .   .   CALLFUNC float64 tc(1) # main.go:11:32
+.   .   .   CALLFUNC-Fun
+.   .   .   .   NAME-input.InputData Class:PFUNC Offset:0 Used FUNC-func(string) float64 tc(1) # input.go:11:6
+.   .   .   CALLFUNC-Args
+.   .   .   .   LITERAL-"Enter the first number: " string tc(1) # main.go:11:33
+.   .   DCL # main.go:12:9
+.   .   .   NAME-main.operator esc(no) Class:PAUTO Offset:0 OnStack Used string tc(1) # main.go:12:9
+.   .   AS Def tc(1) # main.go:12:18
+.   .   .   NAME-main.operator esc(no) Class:PAUTO Offset:0 OnStack Used string tc(1) # main.go:12:9
+.   .   .   CALLFUNC string tc(1) # main.go:12:40
+.   .   .   CALLFUNC-Fun
+.   .   .   .   NAME-input.InputOperator Class:PFUNC Offset:0 Used FUNC-func(string) string tc(1) # input.go:29:6
+.   .   .   CALLFUNC-Args
+.   .   .   .   LITERAL-"Enter the operator (-, +, *, /): " string tc(1) # main.go:12:41
+.   .   DCL # main.go:13:9
+.   .   .   NAME-main.num2 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:13:9
+.   .   AS Def tc(1) # main.go:13:14
+.   .   .   NAME-main.num2 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:13:9
+.   .   .   CALLFUNC float64 tc(1) # main.go:13:32
+.   .   .   CALLFUNC-Fun
+.   .   .   .   NAME-input.InputData Class:PFUNC Offset:0 Used FUNC-func(string) float64 tc(1) # input.go:11:6
+.   .   .   CALLFUNC-Args
+.   .   .   .   LITERAL-"Enter the second number: " string tc(1) # main.go:13:33
+.   .   DCL # main.go:14:9
+.   .   .   NAME-main.res esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:14:9
+.   .   DCL # main.go:14:14
+.   .   .   NAME-main.err esc(no) Class:PAUTO Offset:0 OnStack Used error tc(1) # main.go:14:14
+.   .   DCL # main.go:14:18
+.   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used float64 tc(1) # main.go:14:18
+.   .   DCL # main.go:14:18
+.   .   .   NAME-main..autotmp_6 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:14:18
+.   .   DCL # main.go:14:33
+.   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   DCL # main.go:14:33
+.   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   DCL # main.go:14:33
+.   .   .   NAME-solve.operator esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:5:32
+.   .   AS2 Def tc(1) # main.go:14:33
+.   .   AS2-Lhs
+.   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   NAME-solve.operator esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:5:32
+.   .   AS2-Rhs
+.   .   .   NAME-main.num1 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:11:9
+.   .   .   NAME-main.num2 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:13:9
+.   .   .   NAME-main.operator esc(no) Class:PAUTO Offset:0 OnStack Used string tc(1) # main.go:12:9
+.   .   DCL # main.go:14:33
+.   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   AS tc(1) # main.go:14:33
+.   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   DCL # main.go:14:33
+.   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   AS tc(1) # main.go:14:33
+.   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   INLMARK # +main.go:14:33
+.   .   DCL # main.go:14:33 solve.go:6:5
+.   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   AS Def tc(1) # main.go:14:33 solve.go:6:9
+.   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   LITERAL-0 float64 tc(1) # main.go:14:33 solve.go:6:12
+.   .   SWITCH tc(1) # main.go:14:33 solve.go:7:5
+.   .   SWITCH-Tag
+.   .   .   NAME-solve.operator esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:5:32
+.   .   SWITCH-Cases
+.   .   .   CASE # main.go:14:33 solve.go:8:9
+.   .   .   CASE-List
+.   .   .   .   LITERAL-"+" string tc(1) # main.go:14:33 solve.go:8:14
+.   .   .   CASE-Body
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:9:17
+.   .   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   .   .   ADD float64 tc(1) # main.go:14:33 solve.go:9:24
+.   .   .   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   CASE # main.go:14:33 solve.go:10:9
+.   .   .   CASE-List
+.   .   .   .   LITERAL-"-" string tc(1) # main.go:14:33 solve.go:10:14
+.   .   .   CASE-Body
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:11:17
+.   .   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   .   .   SUB float64 tc(1) # main.go:14:33 solve.go:11:24
+.   .   .   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   CASE # main.go:14:33 solve.go:12:9
+.   .   .   CASE-List
+.   .   .   .   LITERAL-"*" string tc(1) # main.go:14:33 solve.go:12:14
+.   .   .   CASE-Body
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:13:17
+.   .   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   .   .   MUL float64 tc(1) # main.go:14:33 solve.go:13:24
+.   .   .   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   CASE # main.go:14:33 solve.go:14:9
+.   .   .   CASE-List
+.   .   .   .   LITERAL-"/" string tc(1) # main.go:14:33 solve.go:14:14
+.   .   .   CASE-Body
+.   .   .   .   IF tc(1) # main.go:14:33 solve.go:15:13
+.   .   .   .   IF-Cond
+.   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:15:22
+.   .   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   .   .   .   LITERAL-0 float64 tc(1) # main.go:14:33 solve.go:15:25
+.   .   .   .   IF-Body
+.   .   .   .   .   DCL # main.go:14:33 solve.go:16:39
+.   .   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:10
+.   .   .   .   .   AS2 Def tc(1) # main.go:14:33 solve.go:16:39
+.   .   .   .   .   AS2-Lhs
+.   .   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:10
+.   .   .   .   .   AS2-Rhs
+.   .   .   .   .   .   LITERAL-"error: Dividing by zero" string tc(1) # main.go:14:33 solve.go:16:40
+.   .   .   .   .   INLMARK Index:3 # +main.go:14:33 solve.go:16:39
+.   .   .   .   .   DCL tc(1) # main.go:14:33 solve.go:16:39
+.   .   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:23
+.   .   .   .   .   AS tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   NAME-main..autotmp_28 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   PTRLIT esc(h) PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   STRUCTLIT errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:21
+.   .   .   .   .   .   .   STRUCTLIT-List
+.   .   .   .   .   .   .   .   STRUCTKEY errors.s # main.go:14:33 solve.go:16:39 errors.go:62:22
+.   .   .   .   .   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:10
+.   .   .   .   .   AS2 tc(1) # main.go:14:33 solve.go:16:39
+.   .   .   .   .   AS2-Lhs
+.   .   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:23
+.   .   .   .   .   AS2-Rhs
+.   .   .   .   .   .   CONVIFACE Implicit error tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   NAME-main..autotmp_28 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   CONVIFACE-TypeWord
+.   .   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   .   LINKSYMOFFSET-go:itab.*errors.errorString,error Offset:0 uint8 tc(1)
+.   .   .   .   .   .   CONVIFACE-SrcRType
+.   .   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   .   LINKSYMOFFSET-type:*errors.errorString Offset:0 uint8 tc(1)
+.   .   .   .   .   GOTO main..i3 tc(1) # main.go:14:33 solve.go:16:39
+.   .   .   .   .   LABEL main..i3 # main.go:14:33 solve.go:16:39
+.   .   .   .   .   AS2 tc(1) # main.go:14:33
+.   .   .   .   .   AS2-Lhs
+.   .   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   .   .   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   .   .   .   AS2-Rhs
+.   .   .   .   .   .   LITERAL-0 float64 tc(1) # main.go:14:33 solve.go:16:24
+.   .   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:23
+.   .   .   .   .   GOTO main..i0 tc(1) # main.go:14:33
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:18:17
+.   .   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   .   .   DIV float64 tc(1) # main.go:14:33 solve.go:18:24
+.   .   .   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   CASE # main.go:14:33 solve.go:19:9
+.   .   .   CASE-Body
+.   .   .   .   DCL # main.go:14:33 solve.go:20:35
+.   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:10
+.   .   .   .   AS2 Def tc(1) # main.go:14:33 solve.go:20:35
+.   .   .   .   AS2-Lhs
+.   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:10
+.   .   .   .   AS2-Rhs
+.   .   .   .   .   LITERAL-"error: Invalid operator" string tc(1) # main.go:14:33 solve.go:20:36
+.   .   .   .   INLMARK Index:4 # +main.go:14:33 solve.go:20:35
+.   .   .   .   DCL tc(1) # main.go:14:33 solve.go:20:35
+.   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:23
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   NAME-main..autotmp_28 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   PTRLIT esc(h) PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   STRUCTLIT errors.errorString tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:21
+.   .   .   .   .   .   STRUCTLIT-List
+.   .   .   .   .   .   .   STRUCTKEY errors.s # main.go:14:33 solve.go:20:35 errors.go:62:22
+.   .   .   .   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:10
+.   .   .   .   AS2 tc(1) # main.go:14:33 solve.go:20:35
+.   .   .   .   AS2-Lhs
+.   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:23
+.   .   .   .   AS2-Rhs
+.   .   .   .   .   CONVIFACE Implicit error tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   NAME-main..autotmp_28 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   CONVIFACE-TypeWord
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   .   LINKSYMOFFSET-go:itab.*errors.errorString,error Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE-SrcRType
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:*errors.errorString Offset:0 uint8 tc(1)
+.   .   .   .   GOTO main..i4 tc(1) # main.go:14:33 solve.go:20:35
+.   .   .   .   LABEL main..i4 # main.go:14:33 solve.go:20:35
+.   .   .   .   AS2 tc(1) # main.go:14:33
+.   .   .   .   AS2-Lhs
+.   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   .   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   .   .   AS2-Rhs
+.   .   .   .   .   LITERAL-0 float64 tc(1) # main.go:14:33 solve.go:20:20
+.   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:23
+.   .   .   .   GOTO main..i0 tc(1) # main.go:14:33
+.   .   AS2 tc(1) # main.go:14:33
+.   .   AS2-Lhs
+.   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   AS2-Rhs
+.   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   NIL error tc(1) # main.go:14:33 solve.go:22:17
+.   .   GOTO main..i0 tc(1) # main.go:14:33
+.   .   LABEL main..i0 # main.go:14:33
+.   .   AS2 Def tc(1) # main.go:14:18
+.   .   AS2-Lhs
+.   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used float64 tc(1) # main.go:14:18
+.   .   .   NAME-main..autotmp_6 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:14:18
+.   .   AS2-Rhs
+.   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   AS2 Def tc(1) # main.go:14:18
+.   .   AS2-Lhs
+.   .   .   NAME-main.res esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:14:9
+.   .   .   NAME-main.err esc(no) Class:PAUTO Offset:0 OnStack Used error tc(1) # main.go:14:14
+.   .   AS2-Rhs
+.   .   .   CONVNOP float64 tc(1) # solve.go:5:6
+.   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used float64 tc(1) # main.go:14:18
+.   .   .   NAME-main..autotmp_6 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:14:18
+.   .   IF tc(1) # main.go:15:9
+.   .   IF-Cond
+.   .   .   NE bool tc(1) # main.go:15:16
+.   .   .   .   NAME-main.err esc(no) Class:PAUTO Offset:0 OnStack Used error tc(1) # main.go:14:14
+.   .   .   .   NIL error tc(1) # main.go:15:19
+.   .   IF-Body
+.   .   .   DCL # main.go:16:24
+.   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:16:24 print.go:313:14
+.   .   .   AS2 Def tc(1) # main.go:16:24
+.   .   .   AS2-Lhs
+.   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:16:24 print.go:313:14
+.   .   .   AS2-Rhs
+.   .   .   .   SLICELIT esc(no) Len:1 Implicit SLICE-[]any tc(1) # main.go:16:24
+.   .   .   .   SLICELIT-List
+.   .   .   .   .   CONVIFACE Implicit any tc(1) # main.go:16:25
+.   .   .   .   .   .   NAME-main.err esc(no) Class:PAUTO Offset:0 OnStack Used error tc(1) # main.go:14:14
+.   .   .   DCL # main.go:16:24
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:16:24 print.go:313:25
+.   .   .   AS tc(1) # main.go:16:24
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:16:24 print.go:313:25
+.   .   .   DCL # main.go:16:24
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:16:24 print.go:313:32
+.   .   .   AS tc(1) # main.go:16:24
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:16:24 print.go:313:32
+.   .   .   INLMARK Index:1 # +main.go:16:24
+.   .   .   DCL # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_3 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   DCL # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2FUNC Def tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2FUNC-Lhs
+.   .   .   .   NAME-main..autotmp_29 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2FUNC-Rhs
+.   .   .   .   CALLFUNC IsDDD STRUCT-struct { fmt.n int; fmt.err error } tc(1) # main.go:16:24 print.go:314:17
+.   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   NAME-fmt.Fprintln Class:PFUNC Offset:0 Used FUNC-func(io.Writer, ...any) (int, error) tc(1) # print.go:302:6
+.   .   .   .   CALLFUNC-Args
+.   .   .   .   .   CONVIFACE Implicit io.Writer tc(1) # main.go:16:24 print.go:314:20
+.   .   .   .   .   .   NAME-os.Stdout Class:PEXTERN Offset:0 Used PTR-*os.File tc(1) # file.go:66:2
+.   .   .   .   .   CONVIFACE-TypeWord
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:16:24 print.go:314:20
+.   .   .   .   .   .   .   LINKSYMOFFSET-go:itab.*os.File,io.Writer Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE-SrcRType
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:16:24 print.go:314:20
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:*os.File Offset:0 uint8 tc(1)
+.   .   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:16:24 print.go:313:14
+.   .   .   AS2 tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2-Lhs
+.   .   .   .   NAME-main..autotmp_3 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2-Rhs
+.   .   .   .   NAME-main..autotmp_29 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2 tc(1) # main.go:16:24
+.   .   .   AS2-Lhs
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:16:24 print.go:313:25
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:16:24 print.go:313:32
+.   .   .   AS2-Rhs
+.   .   .   .   CONVNOP int tc(1) # print.go:313:6
+.   .   .   .   .   NAME-main..autotmp_3 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   GOTO main..i1 tc(1) # main.go:16:24
+.   .   .   LABEL main..i1 # main.go:16:24
+.   .   IF-Else
+.   .   .   DCL # main.go:18:23
+.   .   .   .   NAME-fmt.format esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:18:23 print.go:232:13
+.   .   .   DCL # main.go:18:23
+.   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:18:23 print.go:232:28
+.   .   .   AS2 Def tc(1) # main.go:18:23
+.   .   .   AS2-Lhs
+.   .   .   .   NAME-fmt.format esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:18:23 print.go:232:13
+.   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:18:23 print.go:232:28
+.   .   .   AS2-Rhs
+.   .   .   .   LITERAL-"result of expression: %v %s %v = %v\n\n" string tc(1) # main.go:18:24
+.   .   .   .   SLICELIT esc(no) Len:4 Implicit SLICE-[]any tc(1) # main.go:18:23
+.   .   .   .   SLICELIT-List
+.   .   .   .   .   CONVIFACE esc(h) Implicit any tc(1) # main.go:18:67
+.   .   .   .   .   .   NAME-main.num1 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:11:9
+.   .   .   .   .   CONVIFACE-TypeWord
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:67
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE-SrcRType
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:67
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE esc(h) Implicit any tc(1) # main.go:18:73
+.   .   .   .   .   .   NAME-main.operator esc(no) Class:PAUTO Offset:0 OnStack Used string tc(1) # main.go:12:9
+.   .   .   .   .   CONVIFACE-TypeWord
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:73
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:string Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE-SrcRType
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:73
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:string Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE esc(h) Implicit any tc(1) # main.go:18:83
+.   .   .   .   .   .   NAME-main.num2 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:13:9
+.   .   .   .   .   CONVIFACE-TypeWord
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:83
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE-SrcRType
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:83
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE esc(h) Implicit any tc(1) # main.go:18:89
+.   .   .   .   .   .   NAME-main.res esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:14:9
+.   .   .   .   .   CONVIFACE-TypeWord
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:89
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE-SrcRType
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:89
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   DCL # main.go:18:23
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:18:23 print.go:232:39
+.   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:18:23 print.go:232:39
+.   .   .   DCL # main.go:18:23
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:18:23 print.go:232:46
+.   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:18:23 print.go:232:46
+.   .   .   INLMARK Index:2 # +main.go:18:23
+.   .   .   DCL # main.go:18:23 print.go:233:2
+.   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:18:23 print.go:233:2
+.   .   .   DCL # main.go:18:23 print.go:233:2
+.   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:18:23 print.go:233:2
+.   .   .   AS tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2FUNC Def tc(1) # main.go:18:23 print.go:233:2
+.   .   .   AS2FUNC-Lhs
+.   .   .   .   NAME-main..autotmp_29 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2FUNC-Rhs
+.   .   .   .   CALLFUNC IsDDD STRUCT-struct { fmt.n int; fmt.err error } tc(1) # main.go:18:23 print.go:233:16
+.   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   NAME-fmt.Fprintf Class:PFUNC Offset:0 Used FUNC-func(io.Writer, string, ...any) (int, error) tc(1) # print.go:222:6
+.   .   .   .   CALLFUNC-Args
+.   .   .   .   .   CONVIFACE Implicit io.Writer tc(1) # main.go:18:23 print.go:233:19
+.   .   .   .   .   .   NAME-os.Stdout Class:PEXTERN Offset:0 Used PTR-*os.File tc(1) # file.go:66:2
+.   .   .   .   .   CONVIFACE-TypeWord
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:23 print.go:233:19
+.   .   .   .   .   .   .   LINKSYMOFFSET-go:itab.*os.File,io.Writer Offset:0 uint8 tc(1)
+.   .   .   .   .   CONVIFACE-SrcRType
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:23 print.go:233:19
+.   .   .   .   .   .   .   LINKSYMOFFSET-type:*os.File Offset:0 uint8 tc(1)
+.   .   .   .   .   NAME-fmt.format esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:18:23 print.go:232:13
+.   .   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:18:23 print.go:232:28
+.   .   .   AS2 tc(1) # main.go:18:23 print.go:233:2
+.   .   .   AS2-Lhs
+.   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:18:23 print.go:233:2
+.   .   .   AS2-Rhs
+.   .   .   .   NAME-main..autotmp_29 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS2 tc(1) # main.go:18:23
+.   .   .   AS2-Lhs
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:18:23 print.go:232:39
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:18:23 print.go:232:46
+.   .   .   AS2-Rhs
+.   .   .   .   CONVNOP int tc(1) # print.go:232:6
+.   .   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:18:23 print.go:233:2
+.   .   .   GOTO main..i2 tc(1) # main.go:18:23
+.   .   .   LABEL main..i2 # main.go:18:23
+after walk main
+.   FOR tc(1) # main.go:10:5
+.   FOR-Post
+.   .   BLOCK # main.go:11:14
+.   FOR-Body
+.   .   DCL # main.go:11:9
+.   .   .   NAME-main.num1 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:11:9
+.   .   AS Def tc(1) # main.go:11:14
+.   .   .   NAME-main.num1 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:11:9
+.   .   .   CALLFUNC Walked float64 tc(1) # main.go:11:32
+.   .   .   CALLFUNC-Fun
+.   .   .   .   NAME-input.InputData Class:PFUNC Offset:0 Used FUNC-func(string) float64 tc(1) # input.go:11:6
+.   .   .   CALLFUNC-Args
+.   .   .   .   LITERAL-"Enter the first number: " string tc(1) # main.go:11:33
+.   .   DCL # main.go:12:9
+.   .   .   NAME-main.operator esc(no) Class:PAUTO Offset:0 OnStack Used string tc(1) # main.go:12:9
+.   .   AS Def tc(1) # main.go:12:18
+.   .   .   NAME-main.operator esc(no) Class:PAUTO Offset:0 OnStack Used string tc(1) # main.go:12:9
+.   .   .   CALLFUNC Walked string tc(1) # main.go:12:40
+.   .   .   CALLFUNC-Fun
+.   .   .   .   NAME-input.InputOperator Class:PFUNC Offset:0 Used FUNC-func(string) string tc(1) # input.go:29:6
+.   .   .   CALLFUNC-Args
+.   .   .   .   LITERAL-"Enter the operator (-, +, *, /): " string tc(1) # main.go:12:41
+.   .   DCL # main.go:13:9
+.   .   .   NAME-main.num2 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:13:9
+.   .   AS Def tc(1) # main.go:13:14
+.   .   .   NAME-main.num2 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:13:9
+.   .   .   CALLFUNC Walked float64 tc(1) # main.go:13:32
+.   .   .   CALLFUNC-Fun
+.   .   .   .   NAME-input.InputData Class:PFUNC Offset:0 Used FUNC-func(string) float64 tc(1) # input.go:11:6
+.   .   .   CALLFUNC-Args
+.   .   .   .   LITERAL-"Enter the second number: " string tc(1) # main.go:13:33
+.   .   DCL # main.go:14:9
+.   .   .   NAME-main.res esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:14:9
+.   .   DCL # main.go:14:14
+.   .   .   NAME-main.err esc(no) Class:PAUTO Offset:0 OnStack Used error tc(1) # main.go:14:14
+.   .   DCL # main.go:14:18
+.   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used float64 tc(1) # main.go:14:18
+.   .   DCL # main.go:14:18
+.   .   .   NAME-main..autotmp_6 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:14:18
+.   .   DCL # main.go:14:33
+.   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   DCL # main.go:14:33
+.   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   DCL # main.go:14:33
+.   .   .   NAME-solve.operator esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:5:32
+.   .   BLOCK # main.go:14:33
+.   .   BLOCK-List
+.   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   NAME-main.num1 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:11:9
+.   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   .   NAME-main.num2 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:13:9
+.   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   NAME-solve.operator esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:5:32
+.   .   .   .   NAME-main.operator esc(no) Class:PAUTO Offset:0 OnStack Used string tc(1) # main.go:12:9
+.   .   DCL # main.go:14:33
+.   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   AS tc(1) # main.go:14:33
+.   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   DCL # main.go:14:33
+.   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   AS tc(1) # main.go:14:33
+.   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   INLMARK # +main.go:14:33
+.   .   DCL # main.go:14:33 solve.go:6:5
+.   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   AS Def tc(1) # main.go:14:33 solve.go:6:9
+.   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   LITERAL-0 float64 tc(1) # main.go:14:33 solve.go:6:12
+.   .   SWITCH Walked tc(1) # main.go:14:33 solve.go:7:5
+.   .   SWITCH-Compiled
+.   .   .   AS tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   NAME-solve.operator esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:5:32
+.   .   .   GOTO main..s10 # main.go:14:33 solve.go:7:5
+.   .   .   LABEL main..s12 # main.go:14:33 solve.go:12:9
+.   .   .   IF # main.go:14:33 solve.go:7:5
+.   .   .   IF-Cond
+.   .   .   .   LE bool tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   INDEX int8 tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   STR2BYTESTMP NonNil SLICE-[]int8 tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   LITERAL-0 int tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   LITERAL-43 int8 tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   IF-Body
+.   .   .   .   IF # _main.go:14:33 solve.go:7:5
+.   .   .   .   IF-Cond
+.   .   .   .   .   ANDAND bool tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   .   .   .   LEN int tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   LITERAL-1 int tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   .   .   .   INDEX byte tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   .   LITERAL-0 int tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   .   .   .   LITERAL-42 byte tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   IF-Body
+.   .   .   .   .   GOTO main..s7 # main.go:14:33 solve.go:12:9
+.   .   .   .   IF-Else
+.   .   .   .   .   IF # _main.go:14:33 solve.go:7:5
+.   .   .   .   .   IF-Cond
+.   .   .   .   .   .   ANDAND bool tc(1) # main.go:14:33 solve.go:8:9
+.   .   .   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:8:9
+.   .   .   .   .   .   .   .   LEN int tc(1) # main.go:14:33 solve.go:8:9
+.   .   .   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   .   LITERAL-1 int tc(1) # main.go:14:33 solve.go:8:9
+.   .   .   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:8:9
+.   .   .   .   .   .   .   .   INDEX byte tc(1) # main.go:14:33 solve.go:8:9
+.   .   .   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   .   .   LITERAL-0 int tc(1) # main.go:14:33 solve.go:8:9
+.   .   .   .   .   .   .   .   LITERAL-43 byte tc(1) # main.go:14:33 solve.go:8:9
+.   .   .   .   .   IF-Body
+.   .   .   .   .   .   GOTO main..s5 # main.go:14:33 solve.go:8:9
+.   .   .   IF-Else
+.   .   .   .   IF # _main.go:14:33 solve.go:7:5
+.   .   .   .   IF-Cond
+.   .   .   .   .   ANDAND bool tc(1) # main.go:14:33 solve.go:10:9
+.   .   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:10:9
+.   .   .   .   .   .   .   LEN int tc(1) # main.go:14:33 solve.go:10:9
+.   .   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   LITERAL-1 int tc(1) # main.go:14:33 solve.go:10:9
+.   .   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:10:9
+.   .   .   .   .   .   .   INDEX byte tc(1) # main.go:14:33 solve.go:10:9
+.   .   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   .   LITERAL-0 int tc(1) # main.go:14:33 solve.go:10:9
+.   .   .   .   .   .   .   LITERAL-45 byte tc(1) # main.go:14:33 solve.go:10:9
+.   .   .   .   IF-Body
+.   .   .   .   .   GOTO main..s6 # main.go:14:33 solve.go:10:9
+.   .   .   .   IF-Else
+.   .   .   .   .   IF # _main.go:14:33 solve.go:7:5
+.   .   .   .   .   IF-Cond
+.   .   .   .   .   .   ANDAND bool tc(1) # main.go:14:33 solve.go:14:9
+.   .   .   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:14:9
+.   .   .   .   .   .   .   .   LEN int tc(1) # main.go:14:33 solve.go:14:9
+.   .   .   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   .   LITERAL-1 int tc(1) # main.go:14:33 solve.go:14:9
+.   .   .   .   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:14:9
+.   .   .   .   .   .   .   .   INDEX byte tc(1) # main.go:14:33 solve.go:14:9
+.   .   .   .   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   .   .   .   LITERAL-0 int tc(1) # main.go:14:33 solve.go:14:9
+.   .   .   .   .   .   .   .   LITERAL-47 byte tc(1) # main.go:14:33 solve.go:14:9
+.   .   .   .   .   IF-Body
+.   .   .   .   .   .   GOTO main..s8 # main.go:14:33 solve.go:14:9
+.   .   .   GOTO main..s11 # main.go:14:33 solve.go:12:9
+.   .   .   LABEL main..s10 # main.go:14:33 solve.go:7:5
+.   .   .   IF # main.go:14:33 solve.go:7:5
+.   .   .   IF-Cond
+.   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   .   .   LEN int tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   .   NAME-main..autotmp_31 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used string tc(1) # main.go:14:33 solve.go:7:5
+.   .   .   .   .   LITERAL-1 int tc(1) # main.go:14:33 solve.go:12:9
+.   .   .   IF-Body
+.   .   .   .   GOTO main..s12 # main.go:14:33 solve.go:12:9
+.   .   .   LABEL main..s11 # main.go:14:33 solve.go:7:5
+.   .   .   GOTO main..s9 # main.go:14:33 solve.go:19:9
+.   .   .   LABEL main..s5 # main.go:14:33 solve.go:8:9
+.   .   .   AS tc(1) # main.go:14:33 solve.go:9:17
+.   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   .   ADD float64 tc(1) # main.go:14:33 solve.go:9:24
+.   .   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   BREAK # main.go:14:33 solve.go:9:17
+.   .   .   LABEL main..s6 # main.go:14:33 solve.go:10:9
+.   .   .   AS tc(1) # main.go:14:33 solve.go:11:17
+.   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   .   SUB float64 tc(1) # main.go:14:33 solve.go:11:24
+.   .   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   BREAK # main.go:14:33 solve.go:11:17
+.   .   .   LABEL main..s7 # main.go:14:33 solve.go:12:9
+.   .   .   AS tc(1) # main.go:14:33 solve.go:13:17
+.   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   .   MUL float64 tc(1) # main.go:14:33 solve.go:13:24
+.   .   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   BREAK # main.go:14:33 solve.go:13:17
+.   .   .   LABEL main..s8 # main.go:14:33 solve.go:14:9
+.   .   .   IF tc(1) # main.go:14:33 solve.go:15:13
+.   .   .   IF-Cond
+.   .   .   .   EQ bool tc(1) # main.go:14:33 solve.go:15:22
+.   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   .   .   LITERAL-0 float64 tc(1) # main.go:14:33 solve.go:15:25
+.   .   .   IF-Body
+.   .   .   .   DCL # main.go:14:33 solve.go:16:39
+.   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:10
+.   .   .   .   BLOCK # main.go:14:33 solve.go:16:39
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS tc(1) # main.go:14:33 solve.go:16:39
+.   .   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:10
+.   .   .   .   .   .   LITERAL-"error: Dividing by zero" string tc(1) # main.go:14:33 solve.go:16:40
+.   .   .   .   INLMARK Index:3 # +main.go:14:33 solve.go:16:39
+.   .   .   .   DCL tc(1) # main.go:14:33 solve.go:16:39
+.   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:23
+.   .   .   .   AS-init
+.   .   .   .   .   AS tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   NAME-main..autotmp_32 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   NEW esc(h) NonNil PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   TYPE errors.errorString Class:PEXTERN Offset:0 type errors.errorString tc(1) # errors.go:66:6
+.   .   .   .   .   BLOCK tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:22
+.   .   .   .   .   BLOCK-List
+.   .   .   .   .   .   AS tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:22
+.   .   .   .   .   .   .   DOT errors.s string tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:22
+.   .   .   .   .   .   .   .   DEREF errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   .   .   NAME-main..autotmp_32 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:10
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   NAME-main..autotmp_28 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   NAME-main..autotmp_32 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   BLOCK # main.go:14:33 solve.go:16:39
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS tc(1) # main.go:14:33 solve.go:16:39
+.   .   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:23
+.   .   .   .   .   .   MAKEFACE error tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   .   .   .   .   LINKSYMOFFSET-go:itab.*errors.errorString,error Offset:0 uint8 tc(1)
+.   .   .   .   .   .   .   NAME-main..autotmp_28 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   GOTO main..i3 tc(1) # main.go:14:33 solve.go:16:39
+.   .   .   .   LABEL main..i3 # main.go:14:33 solve.go:16:39
+.   .   .   .   BLOCK # main.go:14:33
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   .   .   .   .   LITERAL-0 float64 tc(1) # main.go:14:33 solve.go:16:24
+.   .   .   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:16:39 errors.go:61:23
+.   .   .   .   GOTO main..i0 tc(1) # main.go:14:33
+.   .   .   AS tc(1) # main.go:14:33 solve.go:18:17
+.   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   .   DIV float64 tc(1) # main.go:14:33 solve.go:18:24
+.   .   .   .   .   NAME-solve.num1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:12
+.   .   .   .   .   NAME-solve.num2 esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used float64 tc(1) # main.go:14:33 solve.go:5:18
+.   .   .   BREAK # main.go:14:33 solve.go:18:17
+.   .   .   LABEL main..s9 # main.go:14:33 solve.go:19:9
+.   .   .   DCL # main.go:14:33 solve.go:20:35
+.   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:10
+.   .   .   BLOCK # main.go:14:33 solve.go:20:35
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:20:35
+.   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:10
+.   .   .   .   .   LITERAL-"error: Invalid operator" string tc(1) # main.go:14:33 solve.go:20:36
+.   .   .   INLMARK Index:4 # +main.go:14:33 solve.go:20:35
+.   .   .   DCL tc(1) # main.go:14:33 solve.go:20:35
+.   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:23
+.   .   .   AS-init
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   NAME-main..autotmp_33 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   NEW esc(h) NonNil PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   TYPE errors.errorString Class:PEXTERN Offset:0 type errors.errorString tc(1) # errors.go:66:6
+.   .   .   .   BLOCK tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:22
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:22
+.   .   .   .   .   .   DOT errors.s string tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:22
+.   .   .   .   .   .   .   DEREF errors.errorString tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   .   .   NAME-main..autotmp_33 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   NAME-errors.text esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:10
+.   .   .   AS tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   NAME-main..autotmp_28 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   .   NAME-main..autotmp_33 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   BLOCK # main.go:14:33 solve.go:20:35
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:14:33 solve.go:20:35
+.   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:23
+.   .   .   .   .   MAKEFACE error tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:14:33 solve.go:20:35 errors.go:62:9
+.   .   .   .   .   .   .   LINKSYMOFFSET-go:itab.*errors.errorString,error Offset:0 uint8 tc(1)
+.   .   .   .   .   .   NAME-main..autotmp_28 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*errors.errorString tc(1) # main.go:14:33 solve.go:16:39 errors.go:62:9
+.   .   .   GOTO main..i4 tc(1) # main.go:14:33 solve.go:20:35
+.   .   .   LABEL main..i4 # main.go:14:33 solve.go:20:35
+.   .   .   BLOCK # main.go:14:33
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   .   .   .   LITERAL-0 float64 tc(1) # main.go:14:33 solve.go:20:20
+.   .   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:20:35 errors.go:61:23
+.   .   .   GOTO main..i0 tc(1) # main.go:14:33
+.   .   .   BREAK # main.go:14:33
+.   .   BLOCK # main.go:14:33
+.   .   BLOCK-List
+.   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   .   .   NAME-solve.res esc(no) Class:PAUTO Offset:0 InlLocal OnStack Used float64 tc(1) # main.go:14:33 solve.go:6:5
+.   .   .   AS tc(1) # main.go:14:33
+.   .   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   .   .   NIL error tc(1) # main.go:14:33 solve.go:22:17
+.   .   GOTO main..i0 tc(1) # main.go:14:33
+.   .   LABEL main..i0 # main.go:14:33
+.   .   BLOCK # main.go:14:18
+.   .   BLOCK-List
+.   .   .   AS tc(1) # main.go:14:18
+.   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used float64 tc(1) # main.go:14:18
+.   .   .   .   NAME-main.~r0 esc(no) Class:PAUTO Offset:0 InlFormal OnStack float64 tc(1) # main.go:14:33 solve.go:5:50
+.   .   .   AS tc(1) # main.go:14:18
+.   .   .   .   NAME-main..autotmp_6 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:14:18
+.   .   .   .   NAME-main.~r1 esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:14:33 solve.go:5:59
+.   .   BLOCK # main.go:14:18
+.   .   BLOCK-List
+.   .   .   AS tc(1) # main.go:14:18
+.   .   .   .   NAME-main.res esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:14:9
+.   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used float64 tc(1) # main.go:14:18
+.   .   .   AS tc(1) # main.go:14:18
+.   .   .   .   NAME-main.err esc(no) Class:PAUTO Offset:0 OnStack Used error tc(1) # main.go:14:14
+.   .   .   .   NAME-main..autotmp_6 esc(no) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:14:18
+.   .   IF tc(1) # main.go:15:9
+.   .   IF-Cond
+.   .   .   NE bool tc(1) # main.go:15:16
+.   .   .   .   NAME-main.err esc(no) Class:PAUTO Offset:0 OnStack Used error tc(1) # main.go:14:14
+.   .   .   .   NIL error tc(1) # main.go:15:19
+.   .   IF-Body
+.   .   .   DCL # main.go:16:24
+.   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:16:24 print.go:313:14
+.   .   .   BLOCK # main.go:16:24
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:16:24
+.   .   .   .   .   NAME-main..autotmp_35 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used ARRAY-[1]any tc(1) # main.go:16:24
+.   .   .   .   AS tc(1) # main.go:16:24
+.   .   .   .   .   NAME-main..autotmp_34 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[1]any tc(1) # main.go:16:24
+.   .   .   .   .   ADDR PTR-*[1]any tc(1) # main.go:16:24
+.   .   .   .   .   .   NAME-main..autotmp_35 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used ARRAY-[1]any tc(1) # main.go:16:24
+.   .   .   .   BLOCK tc(1) # main.go:16:25
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS-init
+.   .   .   .   .   .   AS # main.go:16:25
+.   .   .   .   .   .   .   NAME-main..autotmp_36 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:25
+.   .   .   .   .   .   .   NAME-main.err esc(no) Class:PAUTO Offset:0 OnStack Used error tc(1) # main.go:14:14
+.   .   .   .   .   .   AS # main.go:16:25
+.   .   .   .   .   .   .   NAME-main..autotmp_37 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   .   .   CONVNOP PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   .   .   .   CONVNOP UNSAFEPTR-unsafe.Pointer tc(1) # main.go:16:25
+.   .   .   .   .   .   .   .   .   ITAB PTR-*uintptr tc(1) # main.go:16:25
+.   .   .   .   .   .   .   .   .   .   NAME-main..autotmp_36 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:25
+.   .   .   .   .   .   IF # main.go:16:25
+.   .   .   .   .   .   IF-Cond
+.   .   .   .   .   .   .   NE untyped bool tc(1) # main.go:16:25
+.   .   .   .   .   .   .   .   NAME-main..autotmp_37 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   .   .   .   NIL PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   .   IF-Body
+.   .   .   .   .   .   .   AS # main.go:16:25
+.   .   .   .   .   .   .   .   NAME-main..autotmp_37 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   .   .   .   DOTPTR runtime._type Bounded PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   .   .   .   .   NAME-main..autotmp_37 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   AS tc(1) # main.go:16:25
+.   .   .   .   .   .   INDEX Bounded any tc(1) # main.go:16:24
+.   .   .   .   .   .   .   DEREF Implicit ARRAY-[1]any tc(1) # main.go:16:24
+.   .   .   .   .   .   .   .   NAME-main..autotmp_34 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[1]any tc(1) # main.go:16:24
+.   .   .   .   .   .   .   LITERAL-0 int tc(1) # main.go:16:24
+.   .   .   .   .   .   MAKEFACE any tc(1) # main.go:16:25
+.   .   .   .   .   .   .   NAME-main..autotmp_37 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   .   .   IDATA PTR-*uint8 tc(1) # main.go:16:25
+.   .   .   .   .   .   .   .   NAME-main..autotmp_36 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:25
+.   .   .   .   BLOCK tc(1) # main.go:16:25
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS tc(1) # main.go:16:25
+.   .   .   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:16:24 print.go:313:14
+.   .   .   .   .   .   SLICEARR SLICE-[]any tc(1) # main.go:16:25
+.   .   .   .   .   .   .   NAME-main..autotmp_34 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[1]any tc(1) # main.go:16:24
+.   .   .   .   BLOCK # main.go:16:24
+.   .   .   DCL # main.go:16:24
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:16:24 print.go:313:25
+.   .   .   AS tc(1) # main.go:16:24
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:16:24 print.go:313:25
+.   .   .   DCL # main.go:16:24
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:16:24 print.go:313:32
+.   .   .   AS tc(1) # main.go:16:24
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:16:24 print.go:313:32
+.   .   .   INLMARK Index:1 # +main.go:16:24
+.   .   .   DCL # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_3 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   DCL # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   AS tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   BLOCK-init
+.   .   .   .   CALLFUNC IsDDD Walked STRUCT-struct { fmt.n int; fmt.err error } tc(1) # main.go:16:24 print.go:314:17
+.   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   NAME-fmt.Fprintln Class:PFUNC Offset:0 Used FUNC-func(io.Writer, ...any) (int, error) tc(1) # print.go:302:6
+.   .   .   .   CALLFUNC-Args
+.   .   .   .   .   MAKEFACE io.Writer tc(1) # main.go:16:24 print.go:314:20
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:16:24 print.go:314:20
+.   .   .   .   .   .   .   LINKSYMOFFSET-go:itab.*os.File,io.Writer Offset:0 uint8 tc(1)
+.   .   .   .   .   .   NAME-os.Stdout Class:PEXTERN Offset:0 Used PTR-*os.File tc(1) # file.go:66:2
+.   .   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:16:24 print.go:313:14
+.   .   .   BLOCK # main.go:16:24 print.go:314:2
+.   .   .   BLOCK-List
+.   .   .   .   AS # main.go:16:24 print.go:314:2
+.   .   .   .   .   NAME-main..autotmp_29 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   .   RESULT int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   AS # main.go:16:24 print.go:314:2
+.   .   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   .   RESULT Index:1 error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   BLOCK # main.go:16:24 print.go:314:2
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   .   NAME-main..autotmp_3 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   .   NAME-main..autotmp_29 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   AS tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   BLOCK # main.go:16:24
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:16:24
+.   .   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:16:24 print.go:313:25
+.   .   .   .   .   NAME-main..autotmp_3 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   AS tc(1) # main.go:16:24
+.   .   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:16:24 print.go:313:32
+.   .   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   GOTO main..i1 tc(1) # main.go:16:24
+.   .   .   LABEL main..i1 # main.go:16:24
+.   .   IF-Else
+.   .   .   DCL # main.go:18:23
+.   .   .   .   NAME-fmt.format esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:18:23 print.go:232:13
+.   .   .   DCL # main.go:18:23
+.   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:18:23 print.go:232:28
+.   .   .   BLOCK # main.go:18:23
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   .   NAME-fmt.format esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:18:23 print.go:232:13
+.   .   .   .   .   LITERAL-"result of expression: %v %s %v = %v\n\n" string tc(1) # main.go:18:24
+.   .   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   .   NAME-main..autotmp_39 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used ARRAY-[4]any tc(1) # main.go:18:23
+.   .   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   .   NAME-main..autotmp_38 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[4]any tc(1) # main.go:18:23
+.   .   .   .   .   ADDR PTR-*[4]any tc(1) # main.go:18:23
+.   .   .   .   .   .   NAME-main..autotmp_39 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used ARRAY-[4]any tc(1) # main.go:18:23
+.   .   .   .   BLOCK tc(1) # main.go:18:67
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS-init
+.   .   .   .   .   .   AS tc(1) # main.go:18:67
+.   .   .   .   .   .   .   NAME-main..autotmp_40 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used float64 tc(1) # main.go:18:67
+.   .   .   .   .   .   .   NAME-main.num1 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:11:9
+.   .   .   .   .   .   AS tc(1) # main.go:18:67
+.   .   .   .   .   .   .   NAME-main..autotmp_41 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used uint64 tc(1) # main.go:18:67
+.   .   .   .   .   .   .   DEREF uint64 tc(1) # main.go:18:67
+.   .   .   .   .   .   .   .   CONVNOP PTR-*uint64 tc(1) # main.go:18:67
+.   .   .   .   .   .   .   .   .   ADDR PTR-*float64 tc(1) # main.go:18:67
+.   .   .   .   .   .   .   .   .   .   NAME-main..autotmp_40 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used float64 tc(1) # main.go:18:67
+.   .   .   .   .   .   AS tc(1) # main.go:18:67
+.   .   .   .   .   .   .   NAME-main..autotmp_42 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:67
+.   .   .   .   .   .   .   CALLFUNC Walked UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:67
+.   .   .   .   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   .   .   .   NAME-runtime.convT64 Class:PFUNC Offset:0 Used FUNC-func(uint64) unsafe.Pointer tc(1)
+.   .   .   .   .   .   .   CALLFUNC-Args
+.   .   .   .   .   .   .   .   NAME-main..autotmp_41 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used uint64 tc(1) # main.go:18:67
+.   .   .   .   .   AS tc(1) # main.go:18:67
+.   .   .   .   .   .   INDEX Bounded any tc(1) # main.go:18:23
+.   .   .   .   .   .   .   DEREF Implicit ARRAY-[4]any tc(1) # main.go:18:23
+.   .   .   .   .   .   .   .   NAME-main..autotmp_38 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[4]any tc(1) # main.go:18:23
+.   .   .   .   .   .   .   LITERAL-0 int tc(1) # main.go:18:23
+.   .   .   .   .   .   MAKEFACE any tc(1) # main.go:18:67
+.   .   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:67
+.   .   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   .   .   .   .   NAME-main..autotmp_42 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:67
+.   .   .   .   BLOCK tc(1) # main.go:18:73
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS-init
+.   .   .   .   .   .   AS tc(1) # main.go:18:73
+.   .   .   .   .   .   .   NAME-main..autotmp_43 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:73
+.   .   .   .   .   .   .   CALLFUNC Walked UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:73
+.   .   .   .   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   .   .   .   NAME-runtime.convTstring Class:PFUNC Offset:0 Used FUNC-func(string) unsafe.Pointer tc(1)
+.   .   .   .   .   .   .   CALLFUNC-Args
+.   .   .   .   .   .   .   .   NAME-main.operator esc(no) Class:PAUTO Offset:0 OnStack Used string tc(1) # main.go:12:9
+.   .   .   .   .   AS tc(1) # main.go:18:73
+.   .   .   .   .   .   INDEX Bounded any tc(1) # main.go:18:67
+.   .   .   .   .   .   .   DEREF Implicit ARRAY-[4]any tc(1) # main.go:18:67
+.   .   .   .   .   .   .   .   NAME-main..autotmp_38 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[4]any tc(1) # main.go:18:23
+.   .   .   .   .   .   .   LITERAL-1 int tc(1) # main.go:18:67
+.   .   .   .   .   .   MAKEFACE any tc(1) # main.go:18:73
+.   .   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:73
+.   .   .   .   .   .   .   .   LINKSYMOFFSET-type:string Offset:0 uint8 tc(1)
+.   .   .   .   .   .   .   NAME-main..autotmp_43 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:73
+.   .   .   .   BLOCK tc(1) # main.go:18:83
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS-init
+.   .   .   .   .   .   AS tc(1) # main.go:18:83
+.   .   .   .   .   .   .   NAME-main..autotmp_44 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used float64 tc(1) # main.go:18:83
+.   .   .   .   .   .   .   NAME-main.num2 esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:13:9
+.   .   .   .   .   .   AS tc(1) # main.go:18:83
+.   .   .   .   .   .   .   NAME-main..autotmp_45 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used uint64 tc(1) # main.go:18:83
+.   .   .   .   .   .   .   DEREF uint64 tc(1) # main.go:18:83
+.   .   .   .   .   .   .   .   CONVNOP PTR-*uint64 tc(1) # main.go:18:83
+.   .   .   .   .   .   .   .   .   ADDR PTR-*float64 tc(1) # main.go:18:83
+.   .   .   .   .   .   .   .   .   .   NAME-main..autotmp_44 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used float64 tc(1) # main.go:18:83
+.   .   .   .   .   .   AS tc(1) # main.go:18:83
+.   .   .   .   .   .   .   NAME-main..autotmp_46 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:83
+.   .   .   .   .   .   .   CALLFUNC Walked UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:83
+.   .   .   .   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   .   .   .   NAME-runtime.convT64 Class:PFUNC Offset:0 Used FUNC-func(uint64) unsafe.Pointer tc(1)
+.   .   .   .   .   .   .   CALLFUNC-Args
+.   .   .   .   .   .   .   .   NAME-main..autotmp_45 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used uint64 tc(1) # main.go:18:83
+.   .   .   .   .   AS tc(1) # main.go:18:83
+.   .   .   .   .   .   INDEX Bounded any tc(1) # main.go:18:73
+.   .   .   .   .   .   .   DEREF Implicit ARRAY-[4]any tc(1) # main.go:18:73
+.   .   .   .   .   .   .   .   NAME-main..autotmp_38 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[4]any tc(1) # main.go:18:23
+.   .   .   .   .   .   .   LITERAL-2 int tc(1) # main.go:18:73
+.   .   .   .   .   .   MAKEFACE any tc(1) # main.go:18:83
+.   .   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:83
+.   .   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   .   .   .   .   NAME-main..autotmp_46 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:83
+.   .   .   .   BLOCK tc(1) # main.go:18:89
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS-init
+.   .   .   .   .   .   AS tc(1) # main.go:18:89
+.   .   .   .   .   .   .   NAME-main..autotmp_47 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used float64 tc(1) # main.go:18:89
+.   .   .   .   .   .   .   NAME-main.res esc(no) Class:PAUTO Offset:0 OnStack Used float64 tc(1) # main.go:14:9
+.   .   .   .   .   .   AS tc(1) # main.go:18:89
+.   .   .   .   .   .   .   NAME-main..autotmp_48 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used uint64 tc(1) # main.go:18:89
+.   .   .   .   .   .   .   DEREF uint64 tc(1) # main.go:18:89
+.   .   .   .   .   .   .   .   CONVNOP PTR-*uint64 tc(1) # main.go:18:89
+.   .   .   .   .   .   .   .   .   ADDR PTR-*float64 tc(1) # main.go:18:89
+.   .   .   .   .   .   .   .   .   .   NAME-main..autotmp_47 esc(N) Class:PAUTO Offset:0 Addrtaken AutoTemp OnStack Used float64 tc(1) # main.go:18:89
+.   .   .   .   .   .   AS tc(1) # main.go:18:89
+.   .   .   .   .   .   .   NAME-main..autotmp_49 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:89
+.   .   .   .   .   .   .   CALLFUNC Walked UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:89
+.   .   .   .   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   .   .   .   NAME-runtime.convT64 Class:PFUNC Offset:0 Used FUNC-func(uint64) unsafe.Pointer tc(1)
+.   .   .   .   .   .   .   CALLFUNC-Args
+.   .   .   .   .   .   .   .   NAME-main..autotmp_48 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used uint64 tc(1) # main.go:18:89
+.   .   .   .   .   AS tc(1) # main.go:18:89
+.   .   .   .   .   .   INDEX Bounded any tc(1) # main.go:18:83
+.   .   .   .   .   .   .   DEREF Implicit ARRAY-[4]any tc(1) # main.go:18:83
+.   .   .   .   .   .   .   .   NAME-main..autotmp_38 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[4]any tc(1) # main.go:18:23
+.   .   .   .   .   .   .   LITERAL-3 int tc(1) # main.go:18:83
+.   .   .   .   .   .   MAKEFACE any tc(1) # main.go:18:89
+.   .   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:89
+.   .   .   .   .   .   .   .   LINKSYMOFFSET-type:float64 Offset:0 uint8 tc(1)
+.   .   .   .   .   .   .   NAME-main..autotmp_49 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used UNSAFEPTR-unsafe.Pointer tc(1) # main.go:18:89
+.   .   .   .   BLOCK tc(1) # main.go:18:89
+.   .   .   .   BLOCK-List
+.   .   .   .   .   AS tc(1) # main.go:18:89
+.   .   .   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:18:23 print.go:232:28
+.   .   .   .   .   .   SLICEARR SLICE-[]any tc(1) # main.go:18:89
+.   .   .   .   .   .   .   NAME-main..autotmp_38 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used PTR-*[4]any tc(1) # main.go:18:23
+.   .   .   .   BLOCK # main.go:18:23
+.   .   .   DCL # main.go:18:23
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:18:23 print.go:232:39
+.   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:18:23 print.go:232:39
+.   .   .   DCL # main.go:18:23
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:18:23 print.go:232:46
+.   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:18:23 print.go:232:46
+.   .   .   INLMARK Index:2 # +main.go:18:23
+.   .   .   DCL # main.go:18:23 print.go:233:2
+.   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:18:23 print.go:233:2
+.   .   .   DCL # main.go:18:23 print.go:233:2
+.   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:18:23 print.go:233:2
+.   .   .   AS tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   BLOCK-init
+.   .   .   .   CALLFUNC IsDDD Walked STRUCT-struct { fmt.n int; fmt.err error } tc(1) # main.go:18:23 print.go:233:16
+.   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   NAME-fmt.Fprintf Class:PFUNC Offset:0 Used FUNC-func(io.Writer, string, ...any) (int, error) tc(1) # print.go:222:6
+.   .   .   .   CALLFUNC-Args
+.   .   .   .   .   MAKEFACE io.Writer tc(1) # main.go:18:23 print.go:233:19
+.   .   .   .   .   .   ADDR PTR-*uint8 tc(1) # main.go:18:23 print.go:233:19
+.   .   .   .   .   .   .   LINKSYMOFFSET-go:itab.*os.File,io.Writer Offset:0 uint8 tc(1)
+.   .   .   .   .   .   NAME-os.Stdout Class:PEXTERN Offset:0 Used PTR-*os.File tc(1) # file.go:66:2
+.   .   .   .   .   NAME-fmt.format esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used string tc(1) # main.go:18:23 print.go:232:13
+.   .   .   .   .   NAME-fmt.a esc(no) Class:PAUTO Offset:0 InlFormal OnStack Used SLICE-[]any tc(1) # main.go:18:23 print.go:232:28
+.   .   .   BLOCK # main.go:18:23 print.go:233:2
+.   .   .   BLOCK-List
+.   .   .   .   AS # main.go:18:23 print.go:233:2
+.   .   .   .   .   NAME-main..autotmp_29 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   .   RESULT int tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   AS # main.go:18:23 print.go:233:2
+.   .   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   .   RESULT Index:1 error tc(1) # main.go:18:23 print.go:233:2
+.   .   .   BLOCK # main.go:18:23 print.go:233:2
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   .   NAME-main..autotmp_29 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # main.go:16:24 print.go:314:2
+.   .   .   .   AS tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   .   NAME-main..autotmp_30 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used error tc(1) # main.go:16:24 print.go:314:2
+.   .   .   BLOCK # main.go:18:23
+.   .   .   BLOCK-List
+.   .   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   .   NAME-fmt.n esc(no) Class:PAUTO Offset:0 InlFormal OnStack int tc(1) # main.go:18:23 print.go:232:39
+.   .   .   .   .   NAME-main..autotmp_4 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used int tc(1) # main.go:18:23 print.go:233:2
+.   .   .   .   AS tc(1) # main.go:18:23
+.   .   .   .   .   NAME-fmt.err esc(no) Class:PAUTO Offset:0 InlFormal OnStack error tc(1) # main.go:18:23 print.go:232:46
+.   .   .   .   .   NAME-main..autotmp_5 esc(no) Class:PAUTO Offset:0 AutoTemp InlLocal OnStack Used error tc(1) # main.go:18:23 print.go:233:2
+.   .   .   GOTO main..i2 tc(1) # main.go:18:23
+.   .   .   LABEL main..i2 # main.go:18:23
+
+before walk type..eq.[4]interface {}
+.   AS tc(1) # <autogenerated>:1:0
+.   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   LITERAL-0 int tc(1) # <autogenerated>:1:0
+.   FOR tc(1) # <autogenerated>:1:0
+.   FOR-Cond
+.   .   LT bool tc(1) # <autogenerated>:1:0
+.   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   .   LITERAL-4 int tc(1) # <autogenerated>:1:0
+.   FOR-Post
+.   .   BLOCK # <autogenerated>:1:0
+.   FOR-Body
+.   .   IF tc(1) # <autogenerated>:1:0
+.   .   IF-Cond
+.   .   .   EQ bool tc(1) # <autogenerated>:1:0
+.   .   .   .   INDEX Bounded any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   DEREF Implicit ARRAY-[4]any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main.p Class:PPARAM Offset:0 OnStack Used PTR-*[4]any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   .   .   INDEX Bounded any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   DEREF Implicit ARRAY-[4]any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main.q Class:PPARAM Offset:0 OnStack Used PTR-*[4]any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   IF-Else
+.   .   .   GOTO main..neq0 tc(1) # <autogenerated>:1:0
+.   .   AS tc(1) # <autogenerated>:1:0
+.   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   .   ADD int tc(1) # <autogenerated>:1:0
+.   .   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   .   .   LITERAL-1 int tc(1) # <autogenerated>:1:0
+.   AS tc(1) # <autogenerated>:1:0
+.   .   NAME-main.r Class:PPARAMOUT Offset:0 OnStack bool tc(1) # <autogenerated>:1:0
+.   .   LITERAL-true bool tc(1) # <autogenerated>:1:0
+.   LABEL main..ret1 tc(1) # <autogenerated>:1:0
+.   RETURN tc(1) # <autogenerated>:1:0
+.   LABEL main..neq0 tc(1) # <autogenerated>:1:0
+.   AS tc(1) # <autogenerated>:1:0
+.   .   NAME-main.r Class:PPARAMOUT Offset:0 OnStack bool tc(1) # <autogenerated>:1:0
+.   .   LITERAL-false bool tc(1) # <autogenerated>:1:0
+.   GOTO main..ret1 tc(1) # <autogenerated>:1:0
+after walk type..eq.[4]interface {}
+.   AS tc(1) # <autogenerated>:1:0
+.   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   LITERAL-0 int tc(1) # <autogenerated>:1:0
+.   FOR tc(1) # <autogenerated>:1:0
+.   FOR-Cond
+.   .   LT bool tc(1) # <autogenerated>:1:0
+.   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   .   LITERAL-4 int tc(1) # <autogenerated>:1:0
+.   FOR-Post
+.   .   BLOCK # <autogenerated>:1:0
+.   FOR-Body
+.   .   IF-init
+.   .   .   AS tc(1) # <autogenerated>:1:0
+.   .   .   .   NAME-main..autotmp_4 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used any tc(1) # <autogenerated>:1:0
+.   .   .   .   INDEX Bounded any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   DEREF Implicit ARRAY-[4]any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main.q Class:PPARAM Offset:0 OnStack Used PTR-*[4]any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   .   AS tc(1) # <autogenerated>:1:0
+.   .   .   .   NAME-main..autotmp_5 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used any tc(1) # <autogenerated>:1:0
+.   .   .   .   INDEX Bounded any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   DEREF Implicit ARRAY-[4]any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main.p Class:PPARAM Offset:0 OnStack Used PTR-*[4]any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   IF tc(1) # <autogenerated>:1:0
+.   .   IF-Cond
+.   .   .   ANDAND bool tc(1) # <autogenerated>:1:0
+.   .   .   .   EQ bool tc(1) # <autogenerated>:1:0
+.   .   .   .   .   ITAB PTR-*uintptr tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main..autotmp_5 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   ITAB PTR-*uintptr tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main..autotmp_4 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used any tc(1) # <autogenerated>:1:0
+.   .   .   .   CALLFUNC Walked bool tc(1) # <autogenerated>:1:0
+.   .   .   .   CALLFUNC-Fun
+.   .   .   .   .   NAME-runtime.efaceeq Class:PFUNC Offset:0 Used FUNC-func(*uintptr, unsafe.Pointer, unsafe.Pointer) bool tc(1)
+.   .   .   .   CALLFUNC-Args
+.   .   .   .   .   ITAB PTR-*uintptr tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main..autotmp_5 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   IDATA UNSAFEPTR-unsafe.Pointer tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main..autotmp_5 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used any tc(1) # <autogenerated>:1:0
+.   .   .   .   .   IDATA UNSAFEPTR-unsafe.Pointer tc(1) # <autogenerated>:1:0
+.   .   .   .   .   .   NAME-main..autotmp_4 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used any tc(1) # <autogenerated>:1:0
+.   .   IF-Else
+.   .   .   GOTO main..neq0 tc(1) # <autogenerated>:1:0
+.   .   AS tc(1) # <autogenerated>:1:0
+.   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   .   ADD int tc(1) # <autogenerated>:1:0
+.   .   .   .   NAME-main..autotmp_3 esc(N) Class:PAUTO Offset:0 AutoTemp OnStack Used int tc(1) # <autogenerated>:1:0
+.   .   .   .   LITERAL-1 int tc(1) # <autogenerated>:1:0
+.   AS tc(1) # <autogenerated>:1:0
+.   .   NAME-main.r Class:PPARAMOUT Offset:0 OnStack bool tc(1) # <autogenerated>:1:0
+.   .   LITERAL-true bool tc(1) # <autogenerated>:1:0
+.   LABEL main..ret1 tc(1) # <autogenerated>:1:0
+.   RETURN tc(1) # <autogenerated>:1:0
+.   LABEL main..neq0 tc(1) # <autogenerated>:1:0
+.   AS tc(1) # <autogenerated>:1:0
+.   .   NAME-main.r Class:PPARAMOUT Offset:0 OnStack bool tc(1) # <autogenerated>:1:0
+.   .   LITERAL-false bool tc(1) # <autogenerated>:1:0
+.   GOTO main..ret1 tc(1) # <autogenerated>:1:0

@@ -1,0 +1,15 @@
+{
+  "filters": [
+    {
+      "first": 11,
+      "second": 10,
+      "operator": "eq"
+    },
+    {
+      "first": 3,
+      "second": 4,
+      "operator": "ne"
+    }
+  ],
+  "operator": "and"
+}

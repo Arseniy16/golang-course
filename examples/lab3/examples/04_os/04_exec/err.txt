@@ -1,0 +1,5 @@
+panic: division by zero
+
+goroutine 1 [running]:
+main.main()
+	/Users/andrianovartemii/Documents/git/spbstu-2024-lgp/lecture-3-examples/04_os/04_exec/internal/service/main.go:34 +0x260
